@@ -1,0 +1,190 @@
+* {
+
+  margin-top: 0;
+  margin-left: 0;
+  margin-right: 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav {
+    background-color:black;
+    position:relative;
+    height:100px;
+    width: 979px;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px; 
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 200px;
+    padding-left: 30px;
+}
+ .type {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    border: solid 1px ;
+    border-radius: 6px;    
+ }
+  .typespecail {
+      text-decoration: none;
+    color: white;
+    border: solid 1px ;
+    border-radius: 6px; 
+    position: absolute;
+    top: 40px;
+    left: 600px;
+    
+ }
+  .allpeices {
+    display: flex; 
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 90px;
+     
+  }
+  .peice {
+    background-color:  rgb(124, 113, 17);
+     width: 250px;
+     height: 250px;
+     position: relative;
+     top: 100px;
+     left: 10px;
+     border-radius: 50px;
+    
+  }
+  .peiceimg {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  .peiceword {
+   position: absolute;
+   top: 210px;
+   right: 150px;
+   font-weight:500;
+  }
+
+  .imglink {
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    right: 30px;
+    top: 190px;
+  }
+  .kidscolor {
+    background-color: #000000;
+    position: relative;
+    height:100px;
+    width: 979px;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px; 
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 200px;
+    padding-left: 30px;
+  }
+  .femalecolor {
+        background-color:  #000000;
+    position: relative;
+    height:100px;
+    width: 979px;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px; 
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 200px;
+    padding-left: 30px;
+  }
+  .femalepeice {
+    background-color: #ce0fb4;
+     width: 250px;
+     height: 250px;
+     position: relative;
+     top: 100px;
+     left: 10px;
+     border-radius: 50px;
+    
+  }
+  a {
+    text-decoration: none;
+    color: #2a3630;
+    cursor:alias;
+  }
+  .fword {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    left: 170px;
+    top: 30px;
+  }
+  
+  .peice:hover {
+    width: 260px;
+    position: relative;
+    height: 260px;
+    transition: 1s;
+  }
+    .femalepeice:hover {
+    width: 260px;
+    position: relative;
+    height: 260px;
+    transition: 1s;
+  }
+
+  
+  /*log page*/
+  .form {
+    position: relative;
+    top: 500px;
+    left: 0px;
+    border: solid rgb(129, 129, 51) 5px;
+    border-radius: 10px;
+
+    width: 1000px;
+    height: 400px;
+  }
+  .inputname {
+    position: relative;
+    top: 50px;
+    left: 260px;
+    display: flex;
+    height: 50px;
+    width: 400px;
+    border-radius: 30px;
+    background-color: white;
+     font-weight:bolder;
+    font-size: larger;
+    color: rgb(0, 0, 0);
+  }
+  .button {
+    position: relative;
+    top: 90px;
+    left: 800px;
+    border-radius: 30px;
+    width: 140px;
+    height: 40px;
+    background-color: white;
+    font-weight:bolder;
+    font-size: larger;
+  }
+  .navimage {
+    width: 300px;
+    position: absolute;
+    left: 700px;
+    top: -100px;
+  }
+  .details {
+    color: white;
+  }
+  .logimage {
+    width: 1000px;
+    position: absolute;
+    top: -90px;
+    height: 900px;
+  }
